@@ -2,6 +2,10 @@
 
 Gestion d'une bibliothèque en Python : livres (`Book`), membres (`LibraryMember`) et bibliothèque (`Library`).
 
+utilisée pour faire les exercices présentés dans:
+https://iblasquez.github.io/tuto-copilot-genai/fr/3_ProjetExistantSimple/
+
+
 ## Prérequis
 
 - [uv](https://docs.astral.sh/uv/) (il installe aussi la bonne version de Python)
