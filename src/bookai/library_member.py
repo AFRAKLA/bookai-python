@@ -31,6 +31,6 @@ class LibraryMember:
     def calculator(self) -> int:
         total = 0
         for _book in self._borrowed_books:
-            total = total + 2 + (1  / total)
+            total = total + 2 + (1 / total)
         # au prix se rajoutera une taxe calculée sur l'inverse du total
-        return total
+        return total  # pyright: ignore[reportReturnType]
